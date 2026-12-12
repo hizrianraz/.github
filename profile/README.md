@@ -30,6 +30,5 @@ hizrian@blackarrows.ai
 
 ---
 
-*Nothing here is investment, legal or tax advice,
-and nothing on this page is an offer or a
+*Nothing here is investment, legal or tax advice, and nothing on this page is an offer or a
 solicitation. Forward-looking statements are intentions, not verified facts.*
