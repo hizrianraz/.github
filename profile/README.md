@@ -26,7 +26,8 @@ infrastructure markets, and all of its work is executed by AI agents.
 
 ## Founder of Ainur Digital
 
-Ainur Digital is a digital-asset proprietary company. It manages its own treasury and trades only its own money. [ainur.digital](https://ainur.digital) · [github.com/ainurdigital](https://github.com/ainurdigital)
+Ainur Digital is a digital-asset proprietary firm. It manages its own treasury,
+and all of its trading is its own capital.
 
 ## Contact
 
