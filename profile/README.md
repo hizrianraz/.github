@@ -24,6 +24,10 @@ argument about that limit, and the argument is what I write about.
 BlackArrows is a superintelligence-native proprietary trading firm. It works in compute
 infrastructure markets, and all of its work is executed by AI agents.
 
+## Founder of Ainur Digital
+
+Ainur Digital is a digital-asset proprietary company. It manages its own treasury and trades only its own money. [ainur.digital](https://ainur.digital) · [github.com/ainurdigital](https://github.com/ainurdigital)
+
 ## Contact
 
 hizrian@blackarrows.ai
